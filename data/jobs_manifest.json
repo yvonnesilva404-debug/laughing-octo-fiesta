@@ -176,8 +176,9 @@
     "jobs_chunk_173.json.gz",
     "jobs_chunk_174.json.gz",
     "jobs_chunk_175.json.gz",
-    "jobs_chunk_176.json.gz"
+    "jobs_chunk_176.json.gz",
+    "jobs_chunk_177.json.gz"
   ],
-  "totalJobs": 4424482,
-  "last_updated": "2026-12-08T04:56:23.553211Z"
+  "totalJobs": 4426423,
+  "last_updated": "2026-12-08T20:08:10.481746Z"
 }
